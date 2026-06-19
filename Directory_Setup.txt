@@ -1,0 +1,18 @@
+str-yield-predictor/
+├── package.json
+├── src/
+│   ├── app.js
+│   ├── config/
+│   │   └── constants.js
+│   ├── controllers/
+│   │   └── predictController.js
+│   ├── routes/
+│   │   └── predictRoutes.js
+│   ├── services/
+│   │   ├── housingService.js
+│   │   ├── tourismService.js
+│   │   └── csvService.js
+│   └── utils/
+│       └── mathUtils.js
+└── data/
+    └── historical_scans.csv

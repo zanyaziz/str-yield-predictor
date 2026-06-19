@@ -1,0 +1,17 @@
+{
+  "name": "str-yield-predictor",
+  "version": "1.0.0",
+  "description": "Identifies undervalued real estate markets primed for STR yield growth using a divergence metric.",
+  "main": "src/app.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/app.js",
+    "cron-scan": "node -e 'import(\"./src/services/csvService.js\").then(m => m.runAndLogGlobalScan())'"
+  },
+  "dependencies": {
+    "axios": "^1.7.9",
+    "csv-writer": "^1.6.0",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2"
+  }
+}
